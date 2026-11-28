@@ -23,7 +23,7 @@
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="navbar-collapse collapse">
-            <LinkContext activeState={{ class: 'active', aria: { 'aria-current': 'step' } }}>
+            <LinkContext activeState={{ class: 'active', aria: { current: 'step' } }}>
                 <ul class="navbar-nav" id="demonavbar">
                     <li class="nav-item">
                         <Link
