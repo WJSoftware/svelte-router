@@ -3,9 +3,9 @@ import { traceOptions, registerRouter, unregisterRouter } from './trace.svelte.j
 import { location } from './Location.js';
 import { routingOptions } from './options.js';
 import { resolveHashValue } from './resolveHashValue.js';
-import { assertAllowedRoutingMode } from '$lib/utils.js';
+import { assertAllowedRoutingMode } from '#lib/utils.js';
 import { RouteHelper } from './RouteHelper.svelte.js';
-import { joinPaths } from '$lib/public-utils.js';
+import { joinPaths } from '#lib/public-utils.js';
 
 /**
  * RouterEngine's options.

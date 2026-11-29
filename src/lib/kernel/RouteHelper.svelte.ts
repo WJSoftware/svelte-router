@@ -1,6 +1,6 @@
-import { joinPaths } from '$lib/public-utils.js';
-import type { AndUntyped, Hash, RouteInfo, RouteParamsRecord } from '$lib/types.js';
-import { noTrailingSlash } from '$lib/utils.js';
+import { joinPaths } from '#lib/public-utils.js';
+import type { AndUntyped, Hash, RouteInfo, RouteParamsRecord } from '#lib/types.js';
+import { noTrailingSlash } from '#lib/utils.js';
 import { location } from './Location.js';
 
 function escapeRegExp(string: string): string {

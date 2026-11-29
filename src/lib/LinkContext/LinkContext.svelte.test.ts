@@ -3,7 +3,7 @@ import { render } from '@testing-library/svelte';
 import { linkCtxKey, type ILinkContext } from './LinkContext.svelte';
 import TestLinkContextWithContextSpy from '$test/TestLinkContextWithContextSpy.svelte';
 import { flushSync } from 'svelte';
-import type { ActiveStateAriaAttributes } from '$lib/types.js';
+import type { ActiveStateAriaAttributes } from '#lib/types.js';
 
 describe('LinkContext', () => {
     afterEach(() => {

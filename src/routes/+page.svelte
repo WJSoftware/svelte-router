@@ -3,6 +3,7 @@
         description: 'Next-level routing for Svelte and Sveltekit',
         tagline:
             "Native Svelte v5 router for SPA's and PWA's with simultaneous path and hash routing",
+        heroImage: false,
         actions: [
             {
                 label: 'Read the docs',

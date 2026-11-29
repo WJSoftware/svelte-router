@@ -1,7 +1,7 @@
 import { describe, test, expect, beforeEach, vi, beforeAll, afterAll } from 'vitest';
 import { render } from '@testing-library/svelte';
 import Router, { getRouterContextKey } from './Router.svelte';
-import { RouterEngine } from '$lib/kernel/RouterEngine.svelte.js';
+import { RouterEngine } from '#lib/kernel/RouterEngine.svelte.js';
 import {
     createTestSnippet,
     createRouterTestSetup,
@@ -9,9 +9,9 @@ import {
     addRoutes
 } from '$test/test-utils.js';
 import { flushSync, createRawSnippet } from 'svelte';
-import { init } from '$lib/init.js';
-import type { RouterChildrenContext } from '$lib/types.js';
-import { location } from '$lib/kernel/Location.js';
+import { init } from '#lib/init.js';
+import type { RouterChildrenContext } from '#lib/types.js';
+import { location } from '#lib/kernel/Location.js';
 
 function basicRouterTests(setup: ReturnType<typeof createRouterTestSetup>) {
     beforeEach(() => {

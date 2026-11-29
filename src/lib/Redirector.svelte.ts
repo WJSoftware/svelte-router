@@ -1,4 +1,4 @@
-import type { Hash, ParameterValue, RedirectedRouteInfo } from '$lib/types.js';
+import type { Hash, ParameterValue, RedirectedRouteInfo } from '#lib/types.js';
 import { RouteHelper } from './kernel/RouteHelper.svelte.js';
 import { location } from './kernel/Location.js';
 import { resolveHashValue } from './kernel/resolveHashValue.js';

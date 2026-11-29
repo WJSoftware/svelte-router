@@ -1,4 +1,4 @@
-import type { BuildHrefOptions } from '$lib/types.js';
+import type { BuildHrefOptions } from '#lib/types.js';
 import { location } from './kernel/Location.js';
 import { mergeQueryParams } from './kernel/preserveQuery.js';
 
