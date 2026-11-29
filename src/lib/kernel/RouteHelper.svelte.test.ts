@@ -7,8 +7,8 @@ import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, test, vi 
 import { RouteHelper } from './RouteHelper.svelte.js';
 import { resolveHashValue } from './resolveHashValue.js';
 import { location } from './Location.js';
-import { init } from '$lib/init.js';
-import type { Hash } from '$lib/types.js';
+import { init } from '#lib/init.js';
+import type { Hash } from '#lib/types.js';
 
 ROUTING_UNIVERSES.forEach((universe) => {
     describe(`RouteHelper - ${universe.text}`, () => {

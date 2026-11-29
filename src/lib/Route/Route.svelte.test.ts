@@ -9,16 +9,16 @@ import {
     ALL_HASHES,
     addMatchingRoute
 } from '$test/test-utils.js';
-import { init } from '$lib/init.js';
-import { location } from '$lib/kernel/Location.js';
+import { init } from '#lib/init.js';
+import { location } from '#lib/kernel/Location.js';
 import TestRouteWithRouter from '$test/TestRouteWithRouter.svelte';
-import { resetRoutingOptions, setRoutingOptions } from '$lib/kernel/options.js';
+import { resetRoutingOptions, setRoutingOptions } from '#lib/kernel/options.js';
 import type {
     ExtendedRoutingOptions,
     RouteChildrenContext,
     RouteParamsRecord
-} from '$lib/types.js';
-import type { RouterEngine } from '$lib/kernel/RouterEngine.svelte.js';
+} from '#lib/types.js';
+import type { RouterEngine } from '#lib/kernel/RouterEngine.svelte.js';
 
 function basicRouteTests(setup: ReturnType<typeof createRouterTestSetup>) {
     beforeEach(() => {

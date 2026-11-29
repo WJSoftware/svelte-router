@@ -1,11 +1,11 @@
 <script lang="ts">
-    import { traceOptions, getAllChildRouters } from '$lib/kernel/trace.svelte.js';
-    import { routePatternsKey, RouterEngine } from '$lib/kernel/RouterEngine.svelte.js';
-    import { resolveHashValue } from '$lib/kernel/resolveHashValue.js';
-    import { getRouterContext } from '$lib/Router/Router.svelte';
+    import { traceOptions, getAllChildRouters } from '#lib/kernel/trace.svelte.js';
+    import { routePatternsKey, RouterEngine } from '#lib/kernel/RouterEngine.svelte.js';
+    import { resolveHashValue } from '#lib/kernel/resolveHashValue.js';
+    import { getRouterContext } from '#lib/Router/Router.svelte';
     import type { ClassValue, HTMLTableAttributes } from 'svelte/elements';
-    import { assertAllowedRoutingMode } from '$lib/utils.js';
-    import type { Hash } from '$lib/types.js';
+    import { assertAllowedRoutingMode } from '#lib/utils.js';
+    import type { Hash } from '#lib/types.js';
 
     type Props = Omit<HTMLTableAttributes, 'children'> & {
         /**
@@ -164,9 +164,9 @@
                 onclick={() => switchToRouter(router?.parent!)}
             >
                 {#if router?.parent}
-                    Parent: <span class="router-property"
-                        >{@render routerId(router.parent, true)}</span
-                    >
+                    Parent: <span class="router-property">
+                        {@render routerId(router.parent, true)}
+                    </span>
                 {:else}
                     (No parent)
                 {/if}

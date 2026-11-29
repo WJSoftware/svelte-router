@@ -1,8 +1,8 @@
 <script lang="ts">
-    import { resolveHashValue } from '$lib/kernel/resolveHashValue.js';
-    import { getRouterContext } from '$lib/Router/Router.svelte';
-    import type { Hash, RouterChildrenContext, WhenPredicate } from '$lib/types.js';
-    import { assertAllowedRoutingMode } from '$lib/utils.js';
+    import { resolveHashValue } from '#lib/kernel/resolveHashValue.js';
+    import { getRouterContext } from '#lib/Router/Router.svelte';
+    import type { Hash, RouterChildrenContext, WhenPredicate } from '#lib/types.js';
+    import { assertAllowedRoutingMode } from '#lib/utils.js';
     import type { Snippet } from 'svelte';
 
     type Props = {

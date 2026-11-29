@@ -1,4 +1,4 @@
-import { init } from '$lib/init.js';
+import { init } from '#lib/init.js';
 import { describe, test, expect, beforeAll, afterAll, beforeEach } from 'vitest';
 import { render } from '@testing-library/svelte';
 import { createRawSnippet } from 'svelte';
@@ -12,9 +12,9 @@ import {
     ALL_HASHES
 } from '$test/test-utils.js';
 import { flushSync } from 'svelte';
-import { resetRoutingOptions, setRoutingOptions } from '$lib/kernel/options.js';
-import type { ExtendedRoutingOptions, RouterChildrenContext } from '$lib/types.js';
-import { location } from '$lib/kernel/Location.js';
+import { resetRoutingOptions, setRoutingOptions } from '#lib/kernel/options.js';
+import type { ExtendedRoutingOptions, RouterChildrenContext } from '#lib/types.js';
+import { location } from '#lib/kernel/Location.js';
 
 function defaultPropsTests(setup: ReturnType<typeof createRouterTestSetup>) {
     const contentText = 'Fallback content.';

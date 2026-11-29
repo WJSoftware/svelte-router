@@ -1,4 +1,4 @@
-import type { Hash } from '$lib/types.js';
+import type { Hash } from '#lib/types.js';
 import { routingOptions } from './options.js';
 
 /**

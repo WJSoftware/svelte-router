@@ -1,5 +1,5 @@
-import { init } from '$lib/init.js';
-import { location } from '$lib/kernel/Location.js';
+import { init } from '#lib/init.js';
+import { location } from '#lib/kernel/Location.js';
 import { describe, test, expect, beforeAll, afterAll, beforeEach, vi, afterEach } from 'vitest';
 import { render, fireEvent } from '@testing-library/svelte';
 import { createRawSnippet } from 'svelte';
@@ -14,10 +14,10 @@ import {
     addMatchingRoute
 } from '$test/test-utils.js';
 import { flushSync } from 'svelte';
-import { resetRoutingOptions, setRoutingOptions } from '$lib/kernel/options.js';
-import type { ExtendedRoutingOptions, LinkChildrenContext } from '$lib/types.js';
-import { linkCtxKey, type ILinkContext } from '$lib/LinkContext/LinkContext.svelte';
-import { calculateHref } from '$lib/kernel/calculateHref.js';
+import { resetRoutingOptions, setRoutingOptions } from '#lib/kernel/options.js';
+import type { ExtendedRoutingOptions, LinkChildrenContext } from '#lib/types.js';
+import { linkCtxKey, type ILinkContext } from '#lib/LinkContext/LinkContext.svelte';
+import { calculateHref } from '#lib/kernel/calculateHref.js';
 
 function basicLinkTests(setup: ReturnType<typeof createRouterTestSetup>) {
     const linkText = 'Test Link';

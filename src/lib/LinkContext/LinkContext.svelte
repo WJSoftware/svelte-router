@@ -1,6 +1,6 @@
 <script lang="ts" module>
-    import type { ActiveState, PreserveQuery } from '$lib/types.js';
-    import { expandAriaAttributes } from '$lib/utils.js';
+    import type { ActiveState, PreserveQuery } from '#lib/types.js';
+    import { expandAriaAttributes } from '#lib/utils.js';
     import { getContext, setContext, type Snippet } from 'svelte';
     import type { AriaAttributes } from 'svelte/elements';
 

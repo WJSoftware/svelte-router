@@ -1,13 +1,13 @@
 <script lang="ts">
-    import { calculateHref } from '$lib/kernel/calculateHref.js';
-    import { calculateState } from '$lib/kernel/calculateState.js';
-    import { location } from '$lib/kernel/Location.js';
-    import { resolveHashValue } from '$lib/kernel/resolveHashValue.js';
-    import { getLinkContext, type ILinkContext } from '$lib/LinkContext/LinkContext.svelte';
-    import { isRouteActive } from '$lib/public-utils.js';
-    import { getRouterContext } from '$lib/Router/Router.svelte';
-    import type { Hash, LinkChildrenContext } from '$lib/types.js';
-    import { assertAllowedRoutingMode, expandAriaAttributes, joinStyles } from '$lib/utils.js';
+    import { calculateHref } from '#lib/kernel/calculateHref.js';
+    import { calculateState } from '#lib/kernel/calculateState.js';
+    import { location } from '#lib/kernel/Location.js';
+    import { resolveHashValue } from '#lib/kernel/resolveHashValue.js';
+    import { getLinkContext, type ILinkContext } from '#lib/LinkContext/LinkContext.svelte';
+    import { isRouteActive } from '#lib/public-utils.js';
+    import { getRouterContext } from '#lib/Router/Router.svelte';
+    import type { Hash, LinkChildrenContext } from '#lib/types.js';
+    import { assertAllowedRoutingMode, expandAriaAttributes, joinStyles } from '#lib/utils.js';
     import { type Snippet } from 'svelte';
     import type { AriaAttributes, HTMLAnchorAttributes } from 'svelte/elements';
 

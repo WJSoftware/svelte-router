@@ -48,7 +48,7 @@ Redirection uses the same route-matching algorithm used by routers on their rout
 ```svelte
 <script lang="ts">
   import { Redirector } from "@svelte-router/core";
-  import { currentUser } from "$lib/auth/current-user.js";
+  import { currentUser } from "#lib/auth/current-user.js";
 
   let redirector = new Redirector(); // Attaches to the default routing universe.
   redirector.redirections.push({
@@ -75,7 +75,7 @@ The actual navigation options can be specified as well as part of the redirectio
 ```svelte
 <script lang="ts">
   import { Redirector } from "@svelte-router/core";
-  import { currentUser } from "$lib/auth/current-user.js";
+  import { currentUser } from "#lib/auth/current-user.js";
 
   let redirector = new Redirector(); // Attaches to the default routing universe.
   redirector.redirections.push({
@@ -100,7 +100,7 @@ It is also possible to perform cross-universe redirection. It is very simple, ac
 ```svelte
 <script lang="ts">
   import { Redirector } from "@svelte-router/core";
-  import { currentUser } from "$lib/auth/current-user.js";
+  import { currentUser } from "#lib/auth/current-user.js";
 
   let redirector = new Redirector(false);
   redirector.redirections.push({
@@ -139,7 +139,7 @@ So, what to do? How can we achieve the desired, final URL? The recommendation is
 ```svelte
 <script lang="ts">
   import { Redirector } from "@svelte-router/core";
-  import { currentUser } from "$lib/auth/current-user.js";
+  import { currentUser } from "#lib/auth/current-user.js";
 
   let redirector = new Redirector(false);
   redirector.redirections.push({
@@ -169,7 +169,7 @@ To illustrate, we could write the simple example as:
 ```svelte
 <script lang="ts">
   import { Redirector, buildHref, calculateHref } from "@svelte-router/core";
-  import { currentUser } from "$lib/auth/current-user.js";
+  import { currentUser } from "#lib/auth/current-user.js";
   import { untrack } from "svelte";
 
   let redirector = new Redirector(false);
@@ -216,7 +216,7 @@ Assuming the current environment’s URL is `https://example.com/some/where#p1=/
 ```svelte
 <script lang="ts">
   import { Redirector, calculateMultiHashFragment } from "@svelte-router/core";
-  import { currentUser } from "$lib/auth/current-user.js";
+  import { currentUser } from "#lib/auth/current-user.js";
 
   let redirector = new Redirector('p1');
   redirector.redirections.push({

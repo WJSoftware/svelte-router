@@ -117,8 +117,8 @@ Parameters are expressed in the form `:<name>[?]`. The optional `"?"` makes the 
 ```svelte
 <script lang="ts">
     import { Router, Route } from '@svelte-router/core';
-    import UserProfile from '$lib/components/user-profile.svelte';
-    import UserDetails from '$lib/components/user-details.svelte';
+    import UserProfile from '#lib/components/user-profile.svelte';
+    import UserDetails from '#lib/components/user-details.svelte';
 </script>
 
 <Router>
@@ -141,7 +141,7 @@ never use this name as a name for one of your parameters.
 ```svelte
 <script lang="ts">
     import { Router, Route } from '@svelte-router/core';
-    import OtherDashboard from '$lib/components/other-dashboard.svelte';
+    import OtherDashboard from '#lib/components/other-dashboard.svelte';
 </script>
 
 <Router>

@@ -1,8 +1,8 @@
 import { afterAll, afterEach, beforeAll, describe, expect, vi, type MockInstance } from 'vitest';
 import { testWithEffect as test } from '$test/testWithEffect.svelte.js';
 import { ALL_HASHES, ROUTING_UNIVERSES } from '$test/test-utils.js';
-import { init } from '$lib/init.js';
-import type { Hash, RouteInfo, RedirectedRouteInfo } from '$lib/types.js';
+import { init } from '#lib/init.js';
+import type { Hash, RouteInfo, RedirectedRouteInfo } from '#lib/types.js';
 import { resolveHashValue } from './kernel/resolveHashValue.js';
 import { Redirector } from './Redirector.svelte.js';
 import { location } from './kernel/Location.js';

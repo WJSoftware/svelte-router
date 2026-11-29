@@ -15,7 +15,7 @@ import { resolveHashValue } from './resolveHashValue.js';
 import { calculateHref } from './calculateHref.js';
 import { calculateState } from './calculateState.js';
 import { preserveQueryInUrl } from './preserveQuery.js';
-import { assertAllowedRoutingMode } from '$lib/utils.js';
+import { assertAllowedRoutingMode } from '#lib/utils.js';
 
 /**
  * A lite version of the location object.  It does not support event listeners or state-setting call interceptions,

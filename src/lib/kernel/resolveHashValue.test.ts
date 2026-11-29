@@ -1,7 +1,7 @@
 import { describe, test, expect, beforeEach } from 'vitest';
 import { routingOptions } from './options.js';
 import { resolveHashValue } from './resolveHashValue.js';
-import type { Hash } from '$lib/types.js';
+import type { Hash } from '#lib/types.js';
 
 describe('resolveHashValue', () => {
     beforeEach(() => {
