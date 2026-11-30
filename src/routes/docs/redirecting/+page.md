@@ -223,10 +223,10 @@ Assuming the current environment’s URL is `https://example.com/some/where#p1=/
     path: '/users/:id',
     and: () => currentUser.isAdmin(),
     href: (rp) => {
-      const fragment = () => calculateMultiHashFragment({
+      const fragment = calculateMultiHashFragment({
         p1: '', // Cleanup.  Empty strings remove the named path.
         'p-new': '/new/path', // Redirection path
-      );
+      });
       return `#${fragment}`;
     },
     goTo: true,
