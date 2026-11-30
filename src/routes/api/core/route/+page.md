@@ -43,7 +43,7 @@ This predicate adds much flexibility and can even use route parameter values in 
 <Route key="sf" path="/some-feature/:id" and={(rp) => rp?.id > 0}>...</Route>
 ```
 
-:::tip[Use and for Guarded Routes]
+:::tip[Use `and` for Guarded Routes]
 This property is ideal to create what is known as “guarded routes” in other router implementations. Note, however, that this is not its only purpose, and it is not the only way to create a guarded route.
 
 It is also **not** ideal if you want to show customized “not authorized” content. Instead, this can be easily achieved by **not** using `and`, and simply condition which content is shown using the children snippet’s route parameters (the `rp` property in the children context object).

@@ -22,8 +22,9 @@ export type State = {
     /**
      * Holds the state data associated to hash routing.
      *
-     * For single (or traditional) hash routing, the value is stored using the `single` key.  For multi-hash routing,
-     * the value is stored using the hash identifier as the key.
+     * For single (or traditional) hash routing, the value is stored using the
+     * `single` key.  For multi-hash routing, the value is stored using the 
+     * hash identifier as the key.
      */
     hash: Record<string, any>;
 };

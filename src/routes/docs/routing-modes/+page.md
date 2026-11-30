@@ -22,7 +22,7 @@ An example:
 </Router>
 ```
 
-The markup defines a `Router` component that works with pathname (path routing) at the top, and then a `Route` component that matches any path that starts with `/hash-feature`. At this point a new `Router` component that uses hash routing is added, along with two routes: One route will work with the nested (hash-routing) `Router` component, but the other will effectively work with the root router, not the nested router, even when inside the hash-routing `Router` component.
+The markup defines a `Router` component that works with `pathname` (path routing) at the top, and then a `Route` component that matches any path that starts with `/hash-feature`. At this point a new `Router` component that uses hash routing is added, along with two routes: One route will work with the nested (hash-routing) `Router` component, but the other will effectively work with the root router, not the nested router, even when inside the hash-routing `Router` component.
 
 This allows total freedom on how and where you add things and to which “routing universe” they belong. These “universes” are parallel and never collide with each other. In fact, there are not just 2 universes: There can be many universes. Continue reading to understand.
 
@@ -57,7 +57,7 @@ The following table describes exactly which universe is selected on all possible
 | A string value | A named hash routing universe                                                                                                                        |
 | `undefined`    | Path Routing if `defaultHash` is `false`; Hash Routing if `defaultHash` is `true`; or whatever named hash routing universe was set in `defaultHash`. |
 
-What is this `defaultHash` value? It is a routing option, and consumers of this library have the opportunity to set its value when initializing the library. The [Introduction](/docs/intro) document explains its use, and its purpose is to save developers the hassle of typing/adding the `hash` property to every routing component everywhere for the case where every component (or at least a majority of the components) are meant to belong to the same routing universe.
+What is this `defaultHash` value? It is a routing initialization option, and consumers of this library have the opportunity to set its value when initializing the library. The [Introduction](/docs/intro) document explains its use, and its purpose is to save developers the hassle of typing/adding the `hash` property to every routing component everywhere for the case where every component (or at least a majority of the components) are meant to belong to the same routing universe.
 
 :::info[There Is No Off Switch for Routing Modes]
 Even if you don’t need it, the ability to do path routing is always on, always present. It cannot be turned off.

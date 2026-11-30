@@ -35,7 +35,7 @@ As seen in the table, `goTo()` just doesn’t care! It doesn’t even define the
 
 The only “intelligence” `goTo()` offers is query string preservation via the `preserveQuery` option.
 
-The `options` parameter for both functions allows state data. The same story seen above is the story about state data: The smart `navigate()` function correctly places state data in a way that doesn’t destroy state data of other routing universes, while the dumb `goto()` function won’t care.
+The `options` parameter for both functions allows state data. The same story seen above is the story about state data: The smart `navigate()` function correctly places state data in a way that doesn’t destroy state data of other routing universes, while the dumb `goTo()` function won’t care.
 
 :::tip[TypeScript Will Help a Bit]
 In the case of state data for `goTo()`, `options.state` is typed as `State`, so you at least get TypeScript errors if you attempt to pass state data that is not conformant to what this routing library expects.
@@ -43,7 +43,7 @@ In the case of state data for `goTo()`, `options.state` is typed as `State`, so 
 
 ## Traversing History
 
-If the user uses the environment’s _Back_ and _Forward_ buttons, the global `location` object will know about it and will stay in sync. In code, this is equivalent to calling `window.history.back()` and and `window.history.forward()`. This should be OK… **most of the time**.
+If the user uses the environment’s _Back_ and _Forward_ buttons, the global `location` object will know about it and will stay in sync. In code, this is equivalent to calling `window.history.back()` and `window.history.forward()`. This should be OK… **most of the time**.
 
 There is a small chance that using these methods directly from the window’s `history` object might become the source of problems. As a best practice, always use the methods in the global `location` object provided by the library: `location.back()`, `location.forward()` and `location.go()`.
 

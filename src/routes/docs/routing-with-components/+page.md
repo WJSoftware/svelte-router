@@ -39,7 +39,7 @@ The following is a basic routing example. This exact same code works in the path
 </Router>
 ```
 
-The `key` property in routes uniquely name routes. The given key must be unique inside the parent router. As an exception to this rule, “other” routes can specify the same key without any other properties to render _disconnected pieces of user interface_ (_DPUI_). These “other” routes, under the _DPUI_ condition, are not really separate routes.
+The `key` property in routes uniquely names routes. The given key must be unique inside the parent router. As an exception to this rule, “other” routes can specify the same key without any other properties to render _disconnected pieces of user interface_ (_DPUI_). These “other” routes, under the _DPUI_ condition, are not really separate routes.
 
 Let’s add some extra things we commonly need:
 
@@ -142,7 +142,7 @@ The first one tells the containing router to ignore the route for fallback conte
 
 The second one allows developers to specify a predicate function. If the function returns true, then that component instance’s fallback content shows. The predicate signature is `(rs: RouteStatusRecord, fallback: boolean) => boolean;`, where `rs` is the parent router’s route-matching status data (which is reactive), and the estimated `fallback` value (also reactive).
 
-:::important[Using when Disconnects Fallback From Its Router]
+:::important[Using `when` Disconnects Fallback From Its Router]
 Effectively speaking, the `when` property brings the `Fallback` component total liberty. It will no longer depend on the router, except for being provided with the router’s route-matching status information to the predicate function.
 :::
 
@@ -183,9 +183,9 @@ Its second typical use is to collect any number of path segments:
 </Route>
 ```
 
-Our search component would parse "the rest" of the query string and perform its duties.
+Our search component would parse "the rest" of the pathname and perform its duties.
 
-Note however, that the `rest` parameter only starts matching at the beginning of a segment.  To exemplify this behavior, let's see a couple of examples.
+Note however, that the `rest` parameter only starts matching at the beginning of a path segment.  To exemplify this behavior, let's see a couple of examples.
 
 Given the pattern `/files/*`:
 
