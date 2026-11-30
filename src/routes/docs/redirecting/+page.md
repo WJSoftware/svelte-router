@@ -177,10 +177,10 @@ To illustrate, we could write the simple example as:
     path: '/users/:id',
     and: () => currentUser.isAdmin(),
     href: (rp) => {
-      const href = untrack(() => buildHref(
+      const href = () => buildHref(
         calculateHref({ hash: false }, "/"), // Path routing
         calculateHref({ hash: true }, '/admin/users', rp?.id.toString()), // Hash routing
-      ));
+      );
       return href;
     },
     goTo: true,
@@ -230,7 +230,6 @@ Assuming the current environment’s URL is `https://example.com/some/where#p1=/
       return `#${fragment}`;
     },
     goTo: true,
-    options: { hash: 'p-new' },
   });
   ...
 </script>
