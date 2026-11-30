@@ -88,9 +88,13 @@
 
     const parentContext = getLinkContext();
     const context = new _LinkContext(
+        // svelte-ignore state_referenced_locally
         replace ?? parentContext?.replace,
+        // svelte-ignore state_referenced_locally
         prependBasePath ?? parentContext?.prependBasePath,
+        // svelte-ignore state_referenced_locally
         preserveQuery ?? parentContext?.preserveQuery,
+        // svelte-ignore state_referenced_locally
         activeState ?? parentContext?.activeState
     );
 
