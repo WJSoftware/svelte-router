@@ -120,6 +120,7 @@
 
     let { router = $bindable(), basePath, id, hash, children }: Props = $props();
 
+    // svelte-ignore state_referenced_locally
     let resolvedHash = resolveHashValue(hash);
     const parentRouter = getRouterContext(resolvedHash);
     if (!router) {

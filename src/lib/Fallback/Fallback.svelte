@@ -62,6 +62,7 @@
 
     let { hash, when, children }: Props = $props();
 
+    // svelte-ignore state_referenced_locally
     const resolvedHash = resolveHashValue(hash);
     assertAllowedRoutingMode(resolvedHash);
 
