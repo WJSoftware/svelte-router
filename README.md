@@ -108,27 +108,27 @@ details.
 
 ```svelte
 <script lang="ts">
-    import { Router, Route } from '@svelte-router/core';
-    import NavBar from './lib/NavBar.svelte';
-    import UserView from './lib/UserView.svelte';
+  import { Router, Route } from '@svelte-router/core';
+  import NavBar from './lib/NavBar.svelte';
+  import UserView from './lib/UserView.svelte';
 </script>
 
 <Router>
-    <NavBar />
-    <div class="container">
-        <!-- content outside routes is always rendered -->
-        <h1>Routing Demo</h1>
-        <Route key="users" path="/users">
-            <!-- content here -->
-        </Route>
-        <Route key="user" path="/users/:userId">
-            <!-- access parameters via the snippet parameter -->
-            {#snippet children({ rp })}
-                <UserView id={rp?.userId} /> <!-- Intellisense will work here!! -->
-            {/snippet}
-        </Route>
-        ...
-    </div>
+  <NavBar />
+  <div class="container">
+    <!-- content outside routes is always rendered -->
+    <h1>Routing Demo</h1>
+    <Route key="users" path="/users">
+      <!-- content here -->
+    </Route>
+    <Route key="user" path="/users/:userId">
+      <!-- access parameters via the snippet parameter -->
+      {#snippet children({ rp })}
+        <UserView id={rp?.userId} /> <!-- Intellisense will work here!! -->
+      {/snippet}
+    </Route>
+    ...
+  </div>
 </Router>
 ```
 
@@ -139,20 +139,20 @@ The best practice is to render the links inside a router's hierarchy, but this i
 ```svelte
 <!-- NavBar.svelte -->
 <script lang="ts">
-    import { Link } from '@svelte-router/core';
+  import { Link } from '@svelte-router/core';
 </script>
 
 <nav>
-    <div class="nav-links">
-        <ul>
-            <li class="nav-link">
-                <Link href="/users" activeFor="users" activeState={{ class: 'active' }}
-                    >All Users</Link
-                >
-            </li>
-            ...
-        </ul>
-    </div>
+  <div class="nav-links">
+    <ul>
+      <li class="nav-link">
+        <Link href="/users" activeFor="users" activeState={{ class: 'active' }}>
+          All Users
+        </Link>
+      </li>
+      ...
+    </ul>
+  </div>
 </nav>
 ```
 
