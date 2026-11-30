@@ -4,7 +4,7 @@ description: API reference for the Link component providing navigation with auto
 ---
 
 :::info[Parent Requirement]
-`Router` optional.
+`Router` optional; `LinkContext` optional.
 :::
 
 This is the component to use whenever we need to provide a hyperlink for navigation. It renders an HTML anchor element, and its properties are fully compatible with those of anchor elements, making it a drop-in replacement whenever you are migrating from no router, or routers that use anchor elements, to this router.
@@ -105,7 +105,7 @@ Whenever a parent router is available and this property is set to `true`, the `L
 
 Type: `PreserveQuery`; Default: `false`; Bindable: **No**
 
-Controls whether or not the URL pushed to the browser’s history preserves its current query string or not.
+Controls whether the URL pushed to the browser’s history preserves its current query string or not.
 
 Whenever the value is true, all query string key/value pairs are preserved; whenever the value is `false`, then no query string key/value pairs are preserved.
 

@@ -78,9 +78,11 @@ Use this function when not depending on the `Link` component or `location.naviga
 
 ## `getRouterContext`
 
-`getRouterContext(hash: boolean | string): RouterEngine | undefined`
+`getRouterContext(hash: Hash): RouterEngine | undefined`
 
 Obtains the closest router context in the component hierarchy. The returned value will be for the specific universe the hash value represents.
+
+This function must be called during the initialization of a component.
 
 ## `init`
 
@@ -96,11 +98,11 @@ Type: `'single' | 'multi'`
 
 Sets the desired hash mode.
 
-#### `implicitMode`
+#### `defaultHash`
 
-Type: `'path' | 'hash'`
+Type: `Hash`
 
-Sets the desired implicit mode (when the hash property is not specified in components).
+Sets the desired value for the `hash` property of components that don't explicitly set a value.
 
 #### `trace.routerHierarchy`
 
@@ -152,6 +154,8 @@ Function that can be used to preserve query string (search parameters) key/value
 
 ## `setRouterContext`
 
-`setRouterContext(router: RouterEngine, hash?: boolean | string): void`
+`setRouterContext(router: RouterEngine, hash?: Hash): void`
 
 Sets the router context for the specific universe the hash value represents.
+
+Like [getRouterContext](#getRouterContext), this function must be called during the initialization of a component.

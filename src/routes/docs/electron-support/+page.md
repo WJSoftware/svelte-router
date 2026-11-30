@@ -3,7 +3,7 @@ title: Electron Support
 description: Learn the specifics of Svelte Router for Electron applications.
 ---
 
-The `@svelte-router/core` router works in **Electron**. Both path and hash routing works. However, path routing requires one extra step, which is very simple:
+The `@svelte-router/core` router works in **Electron**. Both path and hash routing work. However, path routing requires one extra step, which is very simple:
 
 ```typescript
 import { init, location } from '@svelte-router/core';
@@ -18,9 +18,9 @@ Again: **This is only needed for path routing mode**. Hash routing (_single_ or 
 
 ## Applications That Also Run in Browser
 
-If your application also runs in browser, condition this navigation trick to Electron only. One way of doing this is by simply checking if an Electron-only object exists in the global `window` object.
+If your application also runs in browser, condition this navigation trick to Electron only. One way of doing this is by simply checking if an Electron-only object exists in the global `window` (or more generally, `globalThis`) object.
 
-For example, Electron applications commonly register a global electronAPI object via a `preload.js|ts|cjs|cts` script. If this is your case, you can simply do:
+For example, Electron applications commonly register a global `electronAPI` object via a `preload.js|ts|cjs|cts` script. If this is your case, you can simply do:
 
 ```typescript
 import { init, location } from '@svelte-router/core';

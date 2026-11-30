@@ -32,7 +32,7 @@ myRouter.routes.admin = {
 };
 ```
 
-The example creates a `RouterEngine` instance and then adds two routes to it keyed (or named) `"dynamic-route"` and `"admin"`. The routes are immediately matched by virtue of Svelte’s reactive system, and the results of `myRouter.routeStatus` and `myRouter.fallback` are immediately available:
+The example creates a `RouterEngine` instance and then adds two routes to it, keyed (or named) `"dynamic-route"` and `"admin"`. The routes are immediately matched by virtue of Svelte’s reactive system, and the results of `myRouter.routeStatus` and `myRouter.fallback` are immediately available:
 
 ```typescript
 $inspect(myRouter.routeStatus).with((t, v) => {
@@ -50,9 +50,9 @@ Through `routeStatus` we can determine if a route is matching or not, and if it 
 There’s no concrete case in which routing via JavaScript is a must. Everything should be possible via the components approach. This approach is probably useful if our application defines routes as data, or other means.
 
 :::tip[Want Some Coding Entertainment?]
-The ability to create router engines in code should enable a very cool project, if anyone desires: A bundler plug-in (ideally, an [Unplugin](https://unplugin.unjs.io/) plug-in) that can enable developers the definition of routes via the file system, similar to what `Sveltekit`, `sv-router` and `Routify` does.
+The ability to create router engines in code should enable a very cool project, if anyone desires: A bundler plug-in (ideally, an [Unplugin](https://unplugin.unjs.io/) plug-in) that can enable developers the definition of routes via the file system, similar to what `Sveltekit`, `sv-router` and `Routify` do.
 
-Interested? If yes, visit this GitHub issue to discuss.
+Interested? If yes, visit [this GitHub issue](https://github.com/WJSoftware/svelte-router/issues/87) to discuss.
 :::
 
 There are a few things that you might want to do in code, though.
@@ -93,7 +93,7 @@ You can also add routes by creating a reactive array of type `ComponentProps<typ
     });
 </script>
 
-<Router bind:router>
+<Router>
     {#each routes as routeProps (routeProps.key)}
         <Route {...routeProps} />
     {/each}

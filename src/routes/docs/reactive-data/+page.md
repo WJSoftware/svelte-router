@@ -38,29 +38,29 @@ This one keeps track of how many times navigation has occurred:
 </script>
 ```
 
-This one calculates a Boolean control flag to add an extra micro-frontend (using `single-spa`) based on the presence of a particular named path:
+This one calculates a Boolean control flag to add an extra micro-frontend (using `CollageJS`) based on the presence of a particular named path:
 
 ```svelte
 <script lang="ts">
     import { location } from "@svelte-router/core";
-    import { SspaParcel } from "@wjfe/single-spa-svelte";
+    import { Piece, piece } from "@collagejs/svelte";
 
     const mfePathName = "mfe";
     const showExtraMfe = $derived(
         Object.keys(location.hashPaths).includes(mfePathName)
     );
 
-    function loadSspaMfe() { ... }
+    function loadMfe() { ... }
 </script>
 
 {#if showExtraMfe}
-    <SspaParcel sspa={{ config: loadSspaMfe() }} hash={mfePathName} />
+    <Piece {...piece(loadMfe())} hash={mfePathName} />
 {/if}
 ```
 
 ## Reacting to Route Data
 
-Router engines collect route information in their `RouterEngine.routes` property. This is a reactive dictionary where the property name is the route’s key, and the value is the route’s information. Effects and derived calculations can react whenever routes are added or removed as `Route` components come and go to and from the HTML document.
+Router engines collect route information in their `RouterEngine.routes` property. This is a reactive dictionary where the property name is the route’s key, and the value is the route’s information. Effects and derived calculations can react whenever routes are added or removed as `Route` components come into and go out of the HTML document.
 
 However, because router engines immediately calculate route status on changes made to this data, maybe it is just simpler and more informative to react to `RouterEngine.routeStatus`, which is a reactive dictionary object containing route matching information for all routes registered in the router.
 

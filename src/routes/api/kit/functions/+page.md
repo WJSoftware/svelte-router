@@ -15,7 +15,7 @@ Initializes the library. This is a must-do operation before any other functional
 
 Helper function that combines multiple HREF's into a single HREF using `@svelte-router/core`'s `calculateHref` function **for the path routing universe**.
 
-It is important to stress the importance of the highlighted phrase in the previous paragraph: This is a function that works like the stock `calculateHref()` function, but only produces URLs for the path routing universe. Its purpose is to assist in the creation of URLs that are coded into regular (or generally speaking, not in `Link` components) HTML anchor elements.
+It is important to stress the importance of the highlighted phrase in the previous paragraph: This is a function that works like the stock `calculateHref()` function, but only produces URLs for the path routing universe. Its purpose is to assist in the creation of URLs that are coded into regular HTML anchor elements, or generally speaking, not in `Link` components.
 
 There is no overload that doesn't take options. If no options are needed, it is because the function is most likely not needed.
 

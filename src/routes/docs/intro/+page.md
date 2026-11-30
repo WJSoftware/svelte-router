@@ -9,12 +9,12 @@ description: Meet Svelte Router, the most advanced routing library for Svelte wi
 2. Can do path routing using the **History API**, or it can do hash routing using the URL’s hashtag
 3. Can do path routing and hash routing simultaneously 🥇
 4. Can handle multiple routing paths in **multi hash routing mode** 🥇
-5. Can intercept **History API** for full control in micro-frontend environments where other client-side routers might get loaded (React, Vue, Angular, etc.)
-6. Can render disconnected pieces of user interface 🥇
+5. Can render disconnected pieces of user interface 🥇
+6. Can intercept **History API** for full control in micro-frontend environments where other client-side routers might get loaded (React, Vue, Angular, etc.)
 7. Provides a Link component that can use route information to set its active appearance automatically upon route matching
 8. Accepts path matching via a template string or regular expression
 9. Supports route parameters
-10. And the list goes on…
+10. Etc…
 
 ## Quickstart
 
@@ -40,7 +40,7 @@ init(/* options */);
 init({ defaultHash: true });
 ```
 
-Create routers and routes however you need. Routers and routes may contain anything. Routes require a unique key identifier, and `Route` components with the same key share the same activation conditions. Use this to render disconnected pieces of user interface across your application:
+Create routers and routes however you need. Routers and routes may contain any valid children. Routes require a unique key identifier, and `Route` components with the same key share the same activation conditions. Use this to render disconnected pieces of user interface across your application:
 
 ```svelte
 <script lang="ts">
@@ -98,7 +98,7 @@ This example demonstrates a few things:
 - How to conditionally add the `RouterTrace` component based on the URL's query string contents
 - How to access the reactive URL in the library's global `location` object
 
-All that remains now is see about the navigation links in the `NavBar` component, which has been added inside the router on purpose to take advantage of the **active** feature of the `Link` component.
+All that remains now is see about the navigation links in the `NavBar` component, which has been added as a child of the router on purpose to take advantage of the **active** feature of the `Link` component.
 
 ```svelte
 <script lang="ts">

@@ -35,7 +35,9 @@ Since path routing is disallowed, never use the value `false` for the `hash` pro
 
 The default hash value applied during this initialization is `true`. This means that components that don’t explicitly set a value of the `hash` property will route in single hash mode. If you specified a `hashMode` option of `'multi'`, then you must specify a string as default hash, or make sure all Svelte components get their `hash` property specified. Otherwise, an error will occur.
 
+:::tip[Confused?]
 If all of this sounds like nonsense to you, no worries. Forget for now that you read this, continue learning about the library, and once you know about _library modes_, _routing modes_ (a. k. a. routing universes) and a couple other concepts, come back. This will make sense.
+:::
 
 ## History State Details
 
