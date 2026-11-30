@@ -12,7 +12,7 @@ import {
     setupBrowserMocks,
     type RoutingUniverse,
     addMatchingRoute
-} from '$test/test-utils.js';
+} from '#test/test-utils.js';
 import { flushSync } from 'svelte';
 import { resetRoutingOptions, setRoutingOptions } from '#lib/kernel/options.js';
 import type { ExtendedRoutingOptions, LinkChildrenContext } from '#lib/types.js';
