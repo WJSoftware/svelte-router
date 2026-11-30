@@ -7,7 +7,7 @@ import {
     createRouterTestSetup,
     ROUTING_UNIVERSES,
     addRoutes
-} from '$test/test-utils.js';
+} from '#test/test-utils.js';
 import { flushSync, createRawSnippet } from 'svelte';
 import { init } from '#lib/init.js';
 import type { RouterChildrenContext } from '#lib/types.js';

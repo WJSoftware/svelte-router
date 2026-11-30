@@ -8,10 +8,10 @@ import {
     ROUTING_UNIVERSES,
     ALL_HASHES,
     addMatchingRoute
-} from '$test/test-utils.js';
+} from '#test/test-utils.js';
 import { init } from '#lib/init.js';
 import { location } from '#lib/kernel/Location.js';
-import TestRouteWithRouter from '$test/TestRouteWithRouter.svelte';
+import TestRouteWithRouter from '#test/TestRouteWithRouter.svelte';
 import { resetRoutingOptions, setRoutingOptions } from '#lib/kernel/options.js';
 import type {
     ExtendedRoutingOptions,

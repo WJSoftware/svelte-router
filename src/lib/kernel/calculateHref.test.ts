@@ -3,7 +3,7 @@ import { calculateHref } from './calculateHref.js';
 import * as calculateMultiHashHrefModule from './calculateMultiHashFragment.js';
 import { init } from '../init.js';
 import { location } from './Location.js';
-import { ROUTING_UNIVERSES, ALL_HASHES } from '$test/test-utils.js';
+import { ROUTING_UNIVERSES, ALL_HASHES } from '#test/test-utils.js';
 
 describe('calculateHref', () => {
     describe('(...paths) Overload', () => {

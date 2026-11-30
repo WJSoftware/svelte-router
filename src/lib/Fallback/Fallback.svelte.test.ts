@@ -10,7 +10,7 @@ import {
     createTestSnippet,
     ROUTING_UNIVERSES,
     ALL_HASHES
-} from '$test/test-utils.js';
+} from '#test/test-utils.js';
 import { flushSync } from 'svelte';
 import { resetRoutingOptions, setRoutingOptions } from '#lib/kernel/options.js';
 import type { ExtendedRoutingOptions, RouterChildrenContext } from '#lib/types.js';
